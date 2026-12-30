@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Partner Research"
+  short_description: "先确认检索条件，再查找本地合作机构并摘录官网原文"
+  default_prompt: "用 $local-partner-research 帮我找印尼做 AFNR 的本地机构，先写检索 Prompt 供我确认。"
